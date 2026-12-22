@@ -1,0 +1,12 @@
+{
+  "name": "blockbench-cli",
+  "version": "1.0.0",
+  "description": "Blockbench-Modelle aus JavaScript bauen",
+  "type": "module",
+  "bin": {
+    "bb": "bb.mjs"
+  },
+  "engines": {
+    "node": ">=22.2"
+  }
+}
